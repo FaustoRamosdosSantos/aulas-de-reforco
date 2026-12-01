@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
     <footer className="py-2">
-      <div className="container flex justify-center w-fit items-center mx-auto mt-2">
+      <div className="site-shell flex justify-center w-fit items-center mt-2">
         <div className="flex flex-col items-center p-1">
           <p>Logo Whatsapp</p>
           <p>Whatsapp</p>

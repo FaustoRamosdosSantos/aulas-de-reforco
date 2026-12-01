@@ -1,21 +1,22 @@
 const Header = () => {
   return (
-    <div>
-      <header className="justify-between items-center mx-auto w-[90%] flex">
+    <header className="bg-primary text-primary-foreground">
+      <div className="justify-between items-center mx-auto w-[90%] flex py-3 border-b border-primary-foreground/15">
         <div className="flex items-center">
-          <img
-            src="/icon-512.png"
-            alt="Logo"
-            className="h-20 w-20 inline-block mt-1"
-          />
+          <span className="grid h-20 w-20 place-items-center overflow-hidden rounded-full bg-background">
+            <img
+              src="/icon-512.png"
+              alt="Logo"
+              className="h-full w-full object-cover"
+            />
+          </span>
           <h1 className="text-xl font-bold inline-block mx-3">Phi Ensino</h1>
         </div>
         <div>
           <p>Área do Aluno | Área do Responsável | Área do Professor</p>
         </div>
-      </header>
-      <hr className="my-2 w-full" />
-    </div>
+      </div>
+    </header>
   );
 };
 

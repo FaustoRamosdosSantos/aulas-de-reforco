@@ -1,7 +1,7 @@
 const Vantagens = () => {
   return (
-    <section className="py-5">
-      <div className="container mx-auto flex flex-col items-center text-center">
+    <section className="bg-background py-5">
+      <div className="site-shell flex flex-col items-center text-center">
         <h1 className="font-semibold text-7xl my-2">
           O que você encontra comigo
         </h1>
@@ -12,13 +12,26 @@ const Vantagens = () => {
 
       {/* Divisão com os blocos de Vantagens */}
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 mt-10 mx-5 md:mx-20 w-fit ">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-0.5 mt-10 mx-5 md:mx-20 overflow-hidden rounded-xl border-2 border-primary bg-primary">
         {/* Vantagem 1 */}
 
-        <div className="flex flex-col items-center p-6 border rounded-lg">
-          <div className="container mx-auto flex justify-between items-center text-center">
-            <p>"Logo 1"</p>
-            <p>01</p>
+        <div className="relative flex flex-col items-center bg-background p-6">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+            01
+          </p>
+          <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">
+            <svg
+              className="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H4V5.5Zm16 0A2.5 2.5 0 0 0 17.5 3H14v17a3 3 0 0 1 3-3h3V5.5Z" />
+            </svg>
           </div>
           <p className="font-semibold text-xl my-3">Reforço personalizado</p>
           <p>
@@ -30,10 +43,23 @@ const Vantagens = () => {
 
         {/* Vantagem 2 */}
 
-        <div className="flex flex-col items-center p-6 border rounded-lg">
-          <div className="container mx-auto flex justify-between items-center text-center">
-            <p>"Logo 2"</p>
-            <p>02</p>
+        <div className="relative flex flex-col items-center bg-background p-6">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+            02
+          </p>
+          <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">
+            <svg
+              className="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 11.5a8 8 0 0 1-9 7.9 9 9 0 0 1-3.5-1.3L3 20l1.5-4a8 8 0 1 1 15.5-4.5Z" />
+            </svg>
           </div>
           <p className="font-semibold text-xl my-3">Relatórios para os pais</p>
           <p>
@@ -45,10 +71,24 @@ const Vantagens = () => {
 
         {/* Vantagem 3 */}
 
-        <div className="flex flex-col items-center p-6 border rounded-lg">
-          <div className="container mx-auto flex justify-between items-center text-center">
-            <p>"Logo 3"</p>
-            <p>03</p>
+        <div className="relative flex flex-col items-center bg-background p-6">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+            03
+          </p>
+          <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">
+            <svg
+              className="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3.5 2" />
+            </svg>
           </div>
           <p className="font-semibold text-xl my-3">Horários flexíveis</p>
           <p>
@@ -57,7 +97,6 @@ const Vantagens = () => {
           </p>
         </div>
       </div>
-      <hr className="my-10 w-full" />
     </section>
   );
 };

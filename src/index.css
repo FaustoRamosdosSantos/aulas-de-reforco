@@ -1,1 +1,48 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: oklch(0.5 0.1 196);
+  --color-primary-foreground: oklch(0.99 0 0);
+  --color-secondary: oklch(0.88 0.04 196);
+  --color-background: oklch(0.975 0.012 75);
+  --color-foreground: oklch(0.18 0.05 196);
+  --color-card: oklch(1 0 0);
+  --color-muted: oklch(0.94 0.02 196);
+  --color-muted-foreground: oklch(0.48 0.05 196);
+  --color-border: oklch(0.88 0.03 196);
+
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Outfit Variable", system-ui, sans-serif;
+
+  --shadow-lift: 0 24px 60px oklch(0.25 0.046 190 / 14%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+}
+
+/* largura padrão do conteúdo */
+@utility site-shell {
+  width: min(100% - 3rem, 75rem);
+  margin-inline: auto;
+}
+
+/* textura pontilhada das seções teal */
+@utility bg-grain {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in oklab, var(--color-primary-foreground) 6%, transparent) 1px,
+    transparent 0
+  );
+  background-size: 22px 22px;
+}
