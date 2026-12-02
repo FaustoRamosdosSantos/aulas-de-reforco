@@ -10,11 +10,11 @@ const Hero = () => {
           alt="Logo"
           className="h-50 w-50 my-5 mt-3 rounded-full bg-background"
         />
-        <h1 className="font-extrabold text-6xl my-6 px-10 max-w-6xl">
+        <h1 className="font-extrabold text-7xl my-6 px-10 max-w-6xl">
           Aulas Particulares de Matemática e Física que realmente fazem a
           diferença
         </h1>
-        <p className="font-semibold  text-3xl my-1 px-10 max-w-5xl">
+        <p className="text-2xl my-3 px-10 max-w-5xl">
           Reforço escolar personalizado, com relatórios claros para os pais e
           metodologia que respeita o ritmo de cada aluno. Sem enrolação.
         </p>

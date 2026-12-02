@@ -2,18 +2,17 @@ const Contato = () => {
   return (
     <section
       id="contato"
-      className="bg-primary bg-grain text-primary-foreground py-8"
+      className="bg-primary bg-grain text-primary-foreground py-15"
     >
       <div className="container mx-auto flex flex-col items-center text-center">
-        <h1 className="font-semibold text-7xl my-3 text-center">
-          Vamos começar?
-        </h1>
-        <p className="text-3xl my-4">
-          Entre em contato e marque sua primeira aula.
-        </p>
+        <h2 className="font-semibold text-7xl my-10 text-center">
+          Agende a primeira aula:
+        </h2>
         <a
-          href="#"
-          className="my-4 inline-flex items-center rounded-full bg-background px-8 py-3 font-display text-lg font-semibold text-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://wa.me/5511916854747"
+          className="my-4 inline-flex items-center rounded-full bg-background px-15 py-6 font-display text-3xl font-semibold text-primary"
         >
           Fale comigo pelo WhatsApp
         </a>

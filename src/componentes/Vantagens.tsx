@@ -1,22 +1,18 @@
 const Vantagens = () => {
   return (
-    <section className="bg-background py-5">
+    <section className="bg-background py-20">
       <div className="site-shell flex flex-col items-center text-center">
-        <h1 className="font-semibold text-7xl my-2">
+        <h2 className="font-semibold text-7xl my-5">
           O que você encontra comigo
-        </h1>
-        <p className="font-semibold text-2xl my-3 px-10">
-          Ensino atento ao aluno e informação clara para a família.
-        </p>
+        </h2>
       </div>
 
       {/* Divisão com os blocos de Vantagens */}
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-0.5 mt-10 mx-5 md:mx-20 overflow-hidden rounded-xl border-2 border-primary bg-primary">
         {/* Vantagem 1 */}
-
-        <div className="relative flex flex-col items-center bg-background p-6">
-          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+        <div className="relative flex flex-col items-center bg-background p-15">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             01
           </p>
           <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">
@@ -42,9 +38,8 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 2 */}
-
-        <div className="relative flex flex-col items-center bg-background p-6">
-          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+        <div className="relative flex flex-col items-center bg-background p-15">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             02
           </p>
           <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">
@@ -70,9 +65,8 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 3 */}
-
-        <div className="relative flex flex-col items-center bg-background p-6">
-          <p className="absolute top-6 right-6 font-display text-lg text-primary/30">
+        <div className="relative flex flex-col items-center bg-background p-15">
+          <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             03
           </p>
           <div className="grid h-14 w-14 place-items-center rounded-full bg-primary/15 text-primary">

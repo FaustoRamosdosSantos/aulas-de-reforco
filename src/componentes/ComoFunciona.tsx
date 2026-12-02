@@ -1,11 +1,10 @@
 const ComoFunciona = () => {
   return (
-    <section className="bg-background py-8">
-      <div className="site-shell px-4 md:px-45 flex justify-between items-center text-center">
-        <h1 className="font-semibold text-7xl my-3 text-center">
+    <section className="bg-background py-20">
+      <div className="site-shell mx-auto text-center">
+        <h2 className="font-semibold text-7xl my-3 text-center">
           Como Funciona
-        </h1>
-        <p className="text-2xl">um caminho simples, próximo e transparente</p>
+        </h2>
       </div>
 
       {/* Divisão com os blocos de Como Funciona */}
