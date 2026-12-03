@@ -11,7 +11,7 @@ const Vantagens = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-0.5 mt-10 mx-5 md:mx-20 overflow-hidden rounded-xl border-2 border-primary bg-primary">
         {/* Vantagem 1 */}
-        <div className="relative flex flex-col items-center bg-background p-15">
+        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             01
           </p>
@@ -38,7 +38,7 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 2 */}
-        <div className="relative flex flex-col items-center bg-background p-15">
+        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             02
           </p>
@@ -65,7 +65,7 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 3 */}
-        <div className="relative flex flex-col items-center bg-background p-15">
+        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             03
           </p>

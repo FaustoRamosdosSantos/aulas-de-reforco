@@ -12,7 +12,7 @@ const ComoFunciona = () => {
         {/* Bloco 1 */}
         <div className="flex flex-col items-start p-1">
           <div className="flex w-full items-center gap-4 my-3">
-            <span className="font-display font-extrabold text-5xl text-primary">
+            <span className="font-display hover:scale-105 transition-transform duration-200 font-extrabold text-5xl text-primary">
               01
             </span>
             <span className="h-px flex-1 bg-primary/30" />
@@ -27,7 +27,7 @@ const ComoFunciona = () => {
         {/* Bloco 2 */}
         <div className="flex flex-col items-start p-1">
           <div className="flex w-full items-center gap-4 my-3">
-            <span className="font-display font-extrabold text-5xl text-primary">
+            <span className="font-display hover:scale-105 transition-transform duration-200 font-extrabold text-5xl text-primary">
               02
             </span>
             <span className="h-px flex-1 bg-primary/30" />
@@ -42,7 +42,7 @@ const ComoFunciona = () => {
         {/* Bloco 3 */}
         <div className="flex flex-col items-start p-1">
           <div className="flex w-full items-center gap-4 my-3">
-            <span className="font-display font-extrabold text-5xl text-primary">
+            <span className="font-display hover:scale-105 transition-transform duration-200 font-extrabold text-5xl text-primary">
               03
             </span>
           </div>

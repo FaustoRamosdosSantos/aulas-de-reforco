@@ -6,7 +6,7 @@ const Footer = () => {
           href="https://wa.me/5511916854747"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center p-3"
+          className="flex flex-col hover:scale-105 transition-transform duration-200 items-center p-3"
         >
           <svg
             className="h-10 w-10"
@@ -28,7 +28,7 @@ const Footer = () => {
           href="https://www.instagram.com/prof.faustoramos/"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center p-3"
+          className="flex flex-col hover:scale-105 transition-transform duration-200 items-center p-3"
         >
           <svg
             className="h-10 w-10"
@@ -51,7 +51,7 @@ const Footer = () => {
           href="https://www.linkedin.com/in/fausto-ramos-dos-santos-38825619b/"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center p-3"
+          className="flex flex-col hover:scale-105 transition-transform duration-200 items-center p-3"
         >
           <svg
             className="h-10 w-10"

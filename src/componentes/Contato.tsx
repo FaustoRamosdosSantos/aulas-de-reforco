@@ -12,7 +12,7 @@ const Contato = () => {
           target="_blank"
           rel="noopener noreferrer"
           href="https://wa.me/5511916854747"
-          className="my-4 inline-flex items-center rounded-full bg-background px-15 py-6 font-display text-3xl font-semibold text-primary"
+          className="my-4 inline-flex hover:scale-105 transition-transform duration-200 items-center rounded-full bg-background px-15 py-6 font-display text-3xl font-semibold text-primary"
         >
           Fale comigo pelo WhatsApp
         </a>

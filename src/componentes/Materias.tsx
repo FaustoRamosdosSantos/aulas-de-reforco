@@ -10,21 +10,24 @@ const Materias = () => {
 
       {/* Divisão com os blocos de Matérias */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 mx-5 md:mx-20 my-10">
-        <div className="flex flex-col items-start p-6 border-l-4 border-primary bg-background text-foreground rounded-xl">
+        {/* Bloco 1 */}
+        <div className="flex flex-col items-start p-6 border-l-4 hover:-translate-y-2 transition-transform duration-100 border-primary bg-background text-foreground rounded-xl">
           <p className="font-display font-semibold text-3xl text-primary my-3">
             Matemática
           </p>
           <p className="text-lg">ensinada com exemplos intuitivos</p>
         </div>
 
-        <div className="flex flex-col items-start p-6 border-l-4 border-primary bg-background text-foreground rounded-xl">
+        {/* Bloco 2 */}
+        <div className="flex flex-col items-start p-6 border-l-4 hover:-translate-y-2 transition-transform duration-100 border-primary bg-background text-foreground rounded-xl">
           <p className="font-display font-semibold text-3xl text-primary my-3">
             Física
           </p>
           <p className="text-lg">demonstrada com conceitos cotidianos</p>
         </div>
 
-        <div className="flex flex-col items-start p-6 border-l-4 border-primary bg-background text-foreground rounded-xl">
+        {/* Bloco 3 */}
+        <div className="flex flex-col items-start p-6 border-l-4 hover:-translate-y-2 transition-transform duration-100 border-primary bg-background text-foreground rounded-xl">
           <p className="font-display font-semibold text-3xl text-primary my-3">
             Inglês
           </p>
@@ -33,7 +36,8 @@ const Materias = () => {
           </p>
         </div>
 
-        <div className="flex flex-col items-start p-6 border-l-4 border-primary bg-background text-foreground rounded-xl">
+        {/* Bloco 4 */}
+        <div className="flex flex-col items-start p-6 border-l-4 hover:-translate-y-2 transition-transform duration-100 border-primary bg-background text-foreground rounded-xl">
           <p className="font-display font-semibold text-3xl text-primary my-3">
             Filosofia
           </p>

@@ -8,7 +8,7 @@ const Hero = () => {
         <img
           src="/icon-512.png"
           alt="Logo"
-          className="h-50 w-50 my-5 mt-3 rounded-full bg-background"
+          className="h-50 w-50 my-5 mt-3 hover:scale-120 transition-transform duration-1000 rounded-full bg-background"
         />
         <h1 className="font-extrabold text-7xl my-6 px-10 max-w-6xl">
           Aulas Particulares de Matemática e Física que realmente fazem a
@@ -20,7 +20,7 @@ const Hero = () => {
         </p>
         <a
           href="#contato"
-          className="my-3 inline-flex items-center rounded-full bg-background px-8 py-3 font-display text-lg font-semibold text-primary"
+          className="my-3 inline-flex hover:scale-105 transition-transform duration-200 items-center rounded-full bg-background px-8 py-3 font-display text-lg font-semibold text-primary"
         >
           Falar Comigo
         </a>
