@@ -1,17 +1,19 @@
 const Vantagens = () => {
   return (
-    <section className="bg-background py-20">
+    <section className="bg-background py-8 md:py-20">
       <div className="site-shell flex flex-col items-center text-center">
-        <h2 className="font-semibold text-7xl my-5">
+        <h2 className="font-semibold text-4xl sm:text-5xl lg:text-7xl text-balance my-5">
           O que você encontra comigo
         </h2>
       </div>
 
+      <hr className=" site-shell border-primary w-[85%] sm:w-[90%]" />
+
       {/* Divisão com os blocos de Vantagens */}
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-0.5 mt-10 mx-5 md:mx-20 overflow-hidden rounded-xl border-2 border-primary bg-primary">
+      <div className="site-shell grid grid-cols-1 lg:grid-cols-3 gap-0.5 mt-10 overflow-hidden rounded-xl border-2 border-primary bg-primary">
         {/* Vantagem 1 */}
-        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
+        <div className="relative flex flex-col items-center bg-background p-8 xl:p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             01
           </p>
@@ -38,7 +40,7 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 2 */}
-        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
+        <div className="relative flex flex-col items-center bg-background p-8 xl:p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             02
           </p>
@@ -65,7 +67,7 @@ const Vantagens = () => {
         </div>
 
         {/* Vantagem 3 */}
-        <div className="relative flex flex-col items-center bg-background p-15 hover:-translate-y-1 transition-transform duration-100">
+        <div className="relative flex flex-col items-center bg-background p-8 xl:p-15 hover:-translate-y-1 transition-transform duration-100">
           <p className="absolute top-6 right-6 font-display text-lg text-primary/80">
             03
           </p>
