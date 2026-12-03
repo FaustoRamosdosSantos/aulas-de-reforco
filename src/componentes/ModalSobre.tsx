@@ -59,9 +59,18 @@ const ModalSobre = () => {
           href="https://github.com/FaustoRamosdosSantos/aulas-de-reforco"
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-xl px-4 py-2 hover:bg-primary/30 transform-content duration-300 focus-visible:bg-secondary focus-visible:outline-hidden"
+          className="rounded-xl px-2 py-2 hover:bg-primary/30 transform-content duration-300 focus-visible:bg-secondary focus-visible:outline-hidden"
         >
           Ver o código
+        </a>
+
+        <a
+          href="https://www.phiensino.com.br/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-xl px-2 py-2 hover:bg-primary/30 transform-content duration-300 focus-visible:bg-secondary focus-visible:outline-hidden"
+        >
+          Phi Ensino
         </a>
 
         <form method="dialog">
