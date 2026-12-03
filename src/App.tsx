@@ -5,6 +5,7 @@ import Materias from "./componentes/Materias.tsx";
 import ComoFunciona from "./componentes/ComoFunciona.tsx";
 import Contato from "./componentes/Contato.tsx";
 import Footer from "./componentes/Footer.tsx";
+import ModalSobre from "./componentes/ModalSobre.tsx";
 
 const App = () => {
   return (
@@ -18,6 +19,7 @@ const App = () => {
         <Contato />
       </main>
       <Footer />
+      <ModalSobre />
     </>
   );
 };

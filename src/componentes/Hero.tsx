@@ -8,7 +8,7 @@ const Hero = () => {
         <img
           src="/icon-512.png"
           alt="Logo"
-          className="h-36 w-36 sm:h-50 sm:w-50 my-5 mt-3 hover:scale-120 transition-transform duration-100"
+          className="h-36 w-36 sm:h-50 sm:w-50 my-5 mt-3 hover:scale-120 transition-transform duration-1000"
         />
         <h1 className="font-extrabold text-4xl sm:text-6xl lg:text-7xl my-6 md:px-10 max-w-6xl">
           Aulas Particulares de Matemática e Física que realmente fazem a
