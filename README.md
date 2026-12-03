@@ -2,7 +2,7 @@
 
 Página inicial do **Phi Ensino**, meu ambiente de aulas particulares de matemática e física. Esta é uma **versão de demonstração**, feita para o meu portfólio, reconstruída do zero com **React, TypeScript e Tailwind CSS**, mantendo a identidade do projeto original (cores, fontes e conteúdo).
 
-🔗 **Site no ar:** aulas-de-reforco.vercel.app
+🔗 **Site no ar:** aulas-de-reforco-gamma.vercel.app
 
 ## O que a página tem
 
